@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bitácora de Proyecto — Trabajo de Estadística</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sheet">
+
+  <header class="cover">
+    <div class="cover-top">
+      <div class="cover-id">
+        <span class="stamp">DOSSIER</span>
+        <input id="groupLabel" class="group-input" type="text" value="Grupo —" spellcheck="false" aria-label="Nombre o número de grupo">
+      </div>
+      <button id="settingsToggle" class="icon-btn" aria-label="Configurar fechas" title="Configurar fechas">⚙</button>
+    </div>
+
+    <h1 class="title">Trabajo de Estadística</h1>
+    <p class="subtitle">Excel · Storytelling · Defensa oral — seguimiento de consignas</p>
+
+    <div class="rulers">
+      <div class="ruler-block">
+        <div class="ruler-label">
+          <span>Avance de trabajo</span>
+          <span class="ruler-value" id="workPercentLabel">0%</span>
+        </div>
+        <div class="bar-track">
+          <div class="bar-fill work" id="workFill" style="width:0%"></div>
+        </div>
+        <div class="ruler-sub" id="workSub">0 de 0 tareas completadas</div>
+      </div>
+
+      <div class="ruler-block">
+        <div class="ruler-label">
+          <span>Tiempo transcurrido</span>
+          <span class="ruler-value" id="timePercentLabel">0%</span>
+        </div>
+        <div class="time-ruler">
+          <div class="time-track">
+            <div class="time-fill" id="timeFill" style="width:0%"></div>
+            <div class="time-marker" id="timeMarker" style="left:0%"></div>
+          </div>
+        </div>
+        <div class="ruler-sub">
+          <span id="dateStartLabel">—</span>
+          <span class="ruler-sub-sep">→</span>
+          <span id="dateEndLabel">—</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="settings-panel" id="settingsPanel" hidden>
+      <div class="settings-row">
+        <label for="dateStart">Inicio del proyecto</label>
+        <input type="date" id="dateStart">
+      </div>
+      <div class="settings-row">
+        <label for="dateEnd">Entrega final</label>
+        <input type="date" id="dateEnd">
+      </div>
+      <button id="resetBtn" class="reset-btn">Reiniciar checklist</button>
+    </div>
+  </header>
+
+  <main class="phases" id="phases">
+    <!-- las fases se generan por JavaScript -->
+  </main>
+
+  <footer class="footer">
+    <p>Los datos se guardan en este navegador. Formato de entrega: <code>1Dx_GrupoNúmero.xlsx</code> y <code>1Dx_GrupoNúmero.mp4</code></p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
